@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+
+# Jupyter and notebook artifacts
+.ipynb_checkpoints/
+.virtual_documents/
+.jupyter/
+
+# Local tool state
+anaconda_projects/db/*.db
+
+# OS/editor clutter
+.DS_Store
