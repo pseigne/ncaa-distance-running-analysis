@@ -1,0 +1,5 @@
+Model,Selection_Metric,Selection_Value,Test_R2,Test_MAE,Test_RMSE,Details
+LASSO (CV=10),CV_MSE,869.0708159946468,0.0948280133062066,21.45975816072187,30.037010681844095,11 non-zero coefficients
+Best Subset (OLS),Train_RSS,3260385.455308362,0.09404157744130548,21.507994558501903,30.050056298679927,"k=11, features=('male', 'division3', 'baseline_seconds', 'Total_Enrollment', 'Acceptance_Rate', 'Men_Athletic_Aid_Total', 'Avg_Total_Cost', 'SAT_75_percentile', 'avg_winter_temp_c', 'avg_annual_humidity', 'elevation_m')"
+Gradient Boosting,CV_MSE,880.7862927277077,0.08433919106438925,21.240739044504593,30.2105387180358,"learning_rate=0.01, n_estimators=300, max_depth=3"
+Random Forest,CV_MSE,1002.059083634844,-0.06505325195440603,23.3664672186027,32.58193087125965,"max_features=None, n_estimators=400"
